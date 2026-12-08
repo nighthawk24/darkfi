@@ -27,7 +27,7 @@ sha2 = "0.11.0"
 
 # Misc
 async-trait = "0.1.89"
-blake3 = "1.8.5"
+blake3 = "1.8.3"
 rand = "0.8.6"
 tracing = "0.1.44"
 tinyjson = "2.5.1"

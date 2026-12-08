@@ -37,7 +37,7 @@ futures-rustls = {version = "0.26.0", default-features = false, features = ["log
 rustls-pemfile = "2.2.0"
 
 # Crypto
-blake3 = "1.8.5"
+blake3 = "1.8.3"
 bcrypt = "0.19.1"
 crypto_box = {version = "0.9.1", features = ["std", "chacha20"]}
 rand = "0.8.6"

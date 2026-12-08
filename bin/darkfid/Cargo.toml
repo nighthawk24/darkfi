@@ -17,7 +17,7 @@ darkfi-sdk = {path = "../../src/sdk"}
 darkfi-serial = {path = "../../src/serial"}
 
 # Misc
-blake3 = "1.8.5"
+blake3 = "1.8.3"
 bs58 = "0.5.1"
 kvdb-overlay = {git = "https://git.dark.fi/darkrenaissance/kvdb-overlay", version = "0.1.0"}
 tracing = "0.1.44"

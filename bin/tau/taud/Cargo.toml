@@ -32,7 +32,7 @@ darkfi-serial = {path = "../../../src/serial"}
 kvdb-overlay = {git = "https://git.dark.fi/darkrenaissance/kvdb-overlay", version = "0.1.0"}
 
 # Crypto
-blake3 = "1.8.5"
+blake3 = "1.8.3"
 crypto_box = { version = "0.9.1", features = ["std", "chacha20"] }
 rand = "0.8.6"
 
