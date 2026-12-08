@@ -37,7 +37,7 @@ halo2_gadgets = "0.5.0"
 bridgetree = "0.7.0"
 num-bigint = "0.4.6"
 num-traits = "0.2.19"
-pasta_curves = "0.5.1"
+pasta_curves = {version = "0.5.2", features = ["glv"]}
 rand_core = "0.6.4"
 rand = "0.8.6"
 
