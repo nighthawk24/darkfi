@@ -306,7 +306,7 @@ impl PtListener for TorListenerIntern {
             // Validate port correctness
             match streamrequest.request() {
                 IncomingStreamRequest::Begin(begin) => {
-                    if begin.port() != port {
+                    if begin.port().get() != port {
                         return Err(io::Error::new(
                             ErrorKind::ConnectionAborted,
                             "Connection Aborted",
